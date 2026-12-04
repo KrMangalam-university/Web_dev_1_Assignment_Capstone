@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fintech Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a href="#" class="brand"><span class="brand-mark"></span>Ledgerly</a>
+    <nav aria-label="Primary">
+      <a href="#overview">Overview</a>
+      <a href="#transactions">Transactions</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <label class="theme-switch">
+      <input type="checkbox" id="theme">
+      <span class="track" aria-hidden="true"></span>
+      <span>Light</span>
+    </label>
+  </header>
+
+  <main>
+    <section id="overview" aria-labelledby="overview-title">
+      <div class="section-head">
+        <h1 id="overview-title">Your money, <em>at a glance</em></h1>
+        <p>December 2026 summary</p>
+      </div>
+
+      <div class="stats">
+        <article class="card stat stat-hero">
+          <h2>Total balance</h2>
+          <p class="value">₹4,82,350</p>
+          <span class="trend up">▲ 8.2% this month</span>
+        </article>
+        <article class="card stat">
+          <h2>Income</h2>
+          <p class="value">₹1,25,000</p>
+          <span class="trend up">▲ 4.6%</span>
+        </article>
+        <article class="card stat">
+          <h2>Expenses</h2>
+          <p class="value">₹48,720</p>
+          <span class="trend down">▼ 2.1%</span>
+        </article>
+        <article class="card stat">
+          <h2>Savings rate</h2>
+          <p class="value">61%</p>
+          <div class="meter" role="img" aria-label="61 percent saved"><span style="--fill: 61%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="split">
+      <section class="card chart" aria-labelledby="chart-title">
+        <h2 id="chart-title">Spending, last 6 months</h2>
+        <ul class="bars">
+          <li style="--h: 58%" data-value="₹42k"><span>Jul</span></li>
+          <li style="--h: 74%" data-value="₹54k"><span>Aug</span></li>
+          <li style="--h: 63%" data-value="₹46k"><span>Sep</span></li>
+          <li style="--h: 92%" data-value="₹67k"><span>Oct</span></li>
+          <li style="--h: 68%" data-value="₹50k"><span>Nov</span></li>
+          <li style="--h: 66%" data-value="₹49k"><span>Dec</span></li>
+        </ul>
+      </section>
+
+      <section id="transactions" class="card" aria-labelledby="tx-title">
+        <h2 id="tx-title">Recent transactions</h2>
+        <ul class="transactions">
+          <li>
+            <span class="avatar" style="--hue: 160">SA</span>
+            <div><strong>Salary</strong><small>01 Dec · Bank transfer</small></div>
+            <span class="amount credit">+₹1,25,000</span>
+          </li>
+          <li>
+            <span class="avatar" style="--hue: 265">RE</span>
+            <div><strong>Rent</strong><small>02 Dec · UPI</small></div>
+            <span class="amount">−₹18,000</span>
+          </li>
+          <li>
+            <span class="avatar" style="--hue: 25">GR</span>
+            <div><strong>Groceries</strong><small>03 Dec · Debit card</small></div>
+            <span class="amount">−₹3,240</span>
+          </li>
+          <li>
+            <span class="avatar" style="--hue: 205">EL</span>
+            <div><strong>Electricity</strong><small>04 Dec · Autopay</small></div>
+            <span class="amount">−₹2,180</span>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section id="pricing" aria-labelledby="pricing-title">
+      <div class="section-head center">
+        <h2 id="pricing-title">Simple pricing</h2>
+        <p>Start free. Upgrade when your money gets busier.</p>
+      </div>
+
+      <div class="plans">
+        <article class="card plan">
+          <h3>Starter</h3>
+          <p class="price">₹0<small>/month</small></p>
+          <ul>
+            <li>1 bank account</li>
+            <li>50 transactions</li>
+            <li>Basic reports</li>
+          </ul>
+          <a href="#" class="button">Get started</a>
+        </article>
+        <article class="card plan featured">
+          <span class="badge">Most popular</span>
+          <h3>Pro</h3>
+          <p class="price">₹299<small>/month</small></p>
+          <ul>
+            <li>5 bank accounts</li>
+            <li>Unlimited transactions</li>
+            <li>Smart budgets and alerts</li>
+          </ul>
+          <a href="#" class="button primary">Choose Pro</a>
+        </article>
+        <article class="card plan">
+          <h3>Business</h3>
+          <p class="price">₹999<small>/month</small></p>
+          <ul>
+            <li>Unlimited accounts</li>
+            <li>Team access</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#" class="button">Contact sales</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Ledgerly · Demo UI</footer>
+</body>
+</html>
